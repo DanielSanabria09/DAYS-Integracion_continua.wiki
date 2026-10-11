@@ -6,7 +6,7 @@ Aquí muestro cada ejecución del pipeline en el orden en que las fui provocando
 
 Esta es la lista de las 7 ejecuciones del pipeline en la pestaña Actions. Muestra el recorrido completo del taller en orden cronológico (de abajo hacia arriba).
 
-<img width="1397" height="892" alt="Lista" src="https://github.com/user-attachments/assets/597f0861-a5ae-4e87-9d46-781ad483142b" />
+<img width="1600" height="600" alt="Lista" src="https://github.com/user-attachments/assets/597f0861-a5ae-4e87-9d46-781ad483142b" />
 
 
 | Ejecución | Commit | Rama | Resultado | Qué demuestra |
