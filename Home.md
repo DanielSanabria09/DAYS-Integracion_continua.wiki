@@ -1,7 +1,8 @@
 # Taller de Integración Continua con GitHub Actions
 
-**Curso:** Diseño y Arquitectura de Software, Universidad de La Sabana
-**Integrante:** Daniel Felipe Sanabria Solano - danielsansol@unisabana.edu.co
+* **Curso:** Diseño y Arquitectura de Software, Universidad de La Sabana
+* **Integrante:** Daniel Felipe Sanabria Solano
+* **Correo:** danielsansol@unisabana.edu.co
 
 ## Propósito del taller
 
