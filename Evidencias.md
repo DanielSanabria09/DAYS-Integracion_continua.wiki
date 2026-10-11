@@ -41,8 +41,12 @@ Después implementé `notaNecesariaTercerCorte` en `CalculadoraNotas`. El pipeli
 
 Agregué el método `concepto` a `CalculadoraNotas` **sin escribirle pruebas**. Las 16 pruebas existentes siguieron pasando (`Failures: 0`), pero JaCoCo bloqueó el build con este mensaje: `lines covered ratio is 0.73, but expected minimum is 0.80`. Es un tercer tipo de rojo: todo compila y todas las pruebas pasan, pero falla la regla de calidad porque quedó código sin ejecutar.
 
-PEGAR CAPTURA 7
+### Evidencia 6
+
+<img width="2000" height="600" alt="Software7" src="https://github.com/user-attachments/assets/42662339-fb90-495d-98a0-708a23ba4a92" />
 
 Para volver a verde escribí `ConceptoTest`, con casos para los cuatro conceptos (Excelente, Sobresaliente, Aprobado, Reprobado), los valores límite (4.5, 4.0 y 3.0) y dos casos de nota fuera de rango. Todas las pruebas verifican el resultado con `assertEquals` o `assertThrows`, no solo llaman al método. El pipeline quedó en verde con 26 pruebas y el mensaje `All coverage checks have been met`.
 
-PEGAR CAPTURA 8
+### Evidencia 7
+
+<img width="2000" height="600" alt="Software8" src="https://github.com/user-attachments/assets/5eff3e5f-261d-4691-89f0-a0555d2fd991" />
