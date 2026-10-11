@@ -35,7 +35,7 @@ Después implementé `notaNecesariaTercerCorte` en `CalculadoraNotas`. El pipeli
 
 ### Evidencia 5
 
-<img width="1857" height="870" alt="Software6" src="https://github.com/user-attachments/assets/a376de1a-6256-46a4-9f88-6ec35636022c" />
+<img width="2000" height="600" alt="Software6" src="https://github.com/user-attachments/assets/a376de1a-6256-46a4-9f88-6ec35636022c" />
 
 ## Paso 4: rojo por cobertura
 
