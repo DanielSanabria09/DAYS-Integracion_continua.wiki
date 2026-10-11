@@ -2,6 +2,25 @@
 
 Aquí muestro cada ejecución del pipeline en el orden en que las fui provocando. El taller pide ver el pipeline en verde y en rojo, y cada paso tiene su evidencia.
 
+## Vista general de las ejecuciones
+
+Esta es la lista de las 7 ejecuciones del pipeline en la pestaña Actions. Muestra el recorrido completo del taller en orden cronológico (de abajo hacia arriba).
+
+<img width="1397" height="892" alt="Lista" src="https://github.com/user-attachments/assets/597f0861-a5ae-4e87-9d46-781ad483142b" />
+
+
+| Ejecución | Commit | Rama | Resultado | Qué demuestra |
+|---|---|---|---|---|
+| #1 | Primer pipeline | `main` | Verde | El pipeline funciona con el proyecto original (Paso 2). |
+| #2 | Prueba NotaNecesariaTest (rojo) | `main` | Rojo por compilación | Fase Red de TDD: la prueba usa un método que aún no existe (Paso 3). |
+| #3 | Implementa notaNecesariaTercerCorte (verde) | `main` | Verde | Fase Green de TDD: con la implementación pasan las 16 pruebas (Paso 3). |
+| #4 | Agrega concepto sin pruebas (rojo por cobertura) | `main` | Rojo por cobertura | Las pruebas pasan, pero la cobertura cae a 0.73 y JaCoCo bloquea el build (Paso 4). |
+| #5 | Agrega pruebas de concepto (verde por cobertura) | `main` | Verde | Con pruebas que verifican resultados, la cobertura vuelve a cumplir y pasan las 26 pruebas (Paso 4). |
+| #6 | Prueba Proteger Main | `rompe-prueba` | Rojo | Push de la rama con una prueba rota a propósito (Paso 5). |
+| #7 | Prueba Proteger Main | `rompe-prueba` | Rojo | Ejecución que dispara el Pull Request #1 hacia `main` (Paso 5). |
+
+Se ve que las ejecuciones en rojo de `main` (#2 y #4) se corrigieron enseguida con un commit en verde (#3 y #5), y que `main` termina en verde. Las dos ejecuciones en rojo de la rama `rompe-prueba` (#6 y #7) nunca llegaron a `main`, porque la rama protegida bloqueó el Pull Request.
+
 ## Paso 2: primer pipeline en verde
 
 Hice un primer commit (`integrantes.txt`) solo para disparar el pipeline. Quedó en verde: compiló, corrió las 11 pruebas que ya trae el proyecto sin ningún fallo y la verificación de cobertura pasó (`BUILD SUCCESS`). En la primera captura se ven todos los pasos del job con su check verde, y en la segunda el log del paso principal (`mvn -B verify`).
