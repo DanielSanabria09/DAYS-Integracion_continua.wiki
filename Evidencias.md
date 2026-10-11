@@ -6,7 +6,7 @@ Aquí muestro cada ejecución del pipeline en el orden en que las fui provocando
 
 Hice un primer commit (`integrantes.txt`) solo para disparar el pipeline. Quedó en verde: compiló, corrió las 11 pruebas que ya trae el proyecto sin ningún fallo y la verificación de cobertura pasó (`BUILD SUCCESS`). En la primera captura se ven todos los pasos del job con su check verde, y en la segunda el log del paso principal (`mvn -B verify`).
 
-<img width="1851" height="962" alt="Software1" src="https://github.com/user-attachments/assets/ec008b57-5d77-4965-b1a4-3e867913809d" />
+<img width="2300" height="1000" alt="Software1" src="https://github.com/user-attachments/assets/ec008b57-5d77-4965-b1a4-3e867913809d" />
 
 <img width="1852" height="886" alt="Software2" src="https://github.com/user-attachments/assets/ee53474b-4d89-4ef3-9796-0d756a195bfb" />
 
