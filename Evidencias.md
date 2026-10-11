@@ -21,9 +21,13 @@ Hice un primer commit (`integrantes.txt`) solo para disparar el pipeline. Quedó
 
 Subí solo `NotaNecesariaTest`, que llama a un método (`notaNecesariaTercerCorte`) que todavía no existe en `CalculadoraNotas`. El pipeline quedó en rojo **por compilación**: Maven se detuvo al compilar las pruebas, antes de ejecutar ninguna. El log muestra dos errores `cannot find symbol` en las líneas 22 y 27 de `NotaNecesariaTest.java`, que son las dos veces que la prueba llama al método inexistente. Por eso el resumen de la ejecución dice que no se generó reporte de cobertura: las pruebas nunca llegaron a correr.
 
-PEGAR CAPTURA 4
+### Evidencia 3
+<img width="2000" height="600" alt="Software4" src="https://github.com/user-attachments/assets/c30e8442-52ce-42cf-a9bc-8a0044c09cb6" />
 
-PEGAR CAPTURA 5
+
+### Evidencia 4
+<img width="2000" height="600" alt="Software5" src="https://github.com/user-attachments/assets/ec6f89ba-1d8e-4519-a0af-cb701ff5dad7" />
+
 
 ### Fase Green: la implementación
 
