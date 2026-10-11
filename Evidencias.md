@@ -1,0 +1,38 @@
+# Evidencias
+
+Aquí muestro cada ejecución del pipeline en el orden en que las fui provocando. El taller pide ver el pipeline en verde y en rojo, y cada paso tiene su evidencia.
+
+## Paso 2: primer pipeline en verde
+
+Hice un primer commit (`integrantes.txt`) solo para disparar el pipeline. Quedó en verde: compiló, corrió las 11 pruebas que ya trae el proyecto sin ningún fallo y la verificación de cobertura pasó (`BUILD SUCCESS`). En la primera captura se ven todos los pasos del job con su check verde, y en la segunda el log del paso principal (`mvn -B verify`).
+
+<img width="1851" height="962" alt="Software1" src="https://github.com/user-attachments/assets/ec008b57-5d77-4965-b1a4-3e867913809d" />
+
+<img width="1852" height="886" alt="Software2" src="https://github.com/user-attachments/assets/ee53474b-4d89-4ef3-9796-0d756a195bfb" />
+
+
+## Paso 3: TDD (rojo y verde)
+
+### Fase Red: la prueba primero
+
+Subí solo `NotaNecesariaTest`, que llama a un método (`notaNecesariaTercerCorte`) que todavía no existe en `CalculadoraNotas`. El pipeline quedó en rojo **por compilación**: Maven se detuvo al compilar las pruebas, antes de ejecutar ninguna. El log muestra dos errores `cannot find symbol` en las líneas 22 y 27 de `NotaNecesariaTest.java`, que son las dos veces que la prueba llama al método inexistente. Por eso el resumen de la ejecución dice que no se generó reporte de cobertura: las pruebas nunca llegaron a correr.
+
+PEGAR CAPTURA 4
+
+PEGAR CAPTURA 5
+
+### Fase Green: la implementación
+
+Después implementé `notaNecesariaTercerCorte` en `CalculadoraNotas`. El pipeline volvió a verde con 16 pruebas (las 11 anteriores más las 5 nuevas) y 0 fallos.
+
+PEGAR CAPTURA 6
+
+## Paso 4: rojo por cobertura
+
+Agregué el método `concepto` a `CalculadoraNotas` **sin escribirle pruebas**. Las 16 pruebas existentes siguieron pasando (`Failures: 0`), pero JaCoCo bloqueó el build con este mensaje: `lines covered ratio is 0.73, but expected minimum is 0.80`. Es un tercer tipo de rojo: todo compila y todas las pruebas pasan, pero falla la regla de calidad porque quedó código sin ejecutar.
+
+PEGAR CAPTURA 7
+
+Para volver a verde escribí `ConceptoTest`, con casos para los cuatro conceptos (Excelente, Sobresaliente, Aprobado, Reprobado), los valores límite (4.5, 4.0 y 3.0) y dos casos de nota fuera de rango. Todas las pruebas verifican el resultado con `assertEquals` o `assertThrows`, no solo llaman al método. El pipeline quedó en verde con 26 pruebas y el mensaje `All coverage checks have been met`.
+
+PEGAR CAPTURA 8
