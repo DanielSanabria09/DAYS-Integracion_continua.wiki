@@ -16,7 +16,7 @@ Creé el ruleset en **Settings → Rules → Rulesets → New branch ruleset** c
 
 Ese nombre es el del job definido en el `ci.yml`. Por eso el check solo aparece en la lista de GitHub después de que el pipeline corrió al menos una vez.
 
-<img width="1850" height="967" alt="Ruleset" src="https://github.com/user-attachments/assets/4e5d0f5f-4146-4211-8f4f-524dd4f9229a" />
+<img width="2000" height="600" alt="Ruleset" src="https://github.com/user-attachments/assets/4e5d0f5f-4146-4211-8f4f-524dd4f9229a" />
 
 
 ## Prueba de que bloquea
