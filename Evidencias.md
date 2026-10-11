@@ -10,6 +10,8 @@ Hice un primer commit (`integrantes.txt`) solo para disparar el pipeline. Quedó
 
 <img width="2000" height="600" alt="Software1" src="https://github.com/user-attachments/assets/ec008b57-5d77-4965-b1a4-3e867913809d" />
 
+### Evidencia 2
+
 <img width="2000" height="600" alt="Software2" src="https://github.com/user-attachments/assets/ee53474b-4d89-4ef3-9796-0d756a195bfb" />
 
 
